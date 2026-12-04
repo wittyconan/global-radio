@@ -15,6 +15,12 @@ const router = createRouter({
         title: '首页'
       }
     },
+    // 直接打开 /index.html 会白屏：history 模式的路由不认这条路径，
+    // 转回首页（Cloudflare Pages 的 SPA 回退也会走到 /，这里是双保险）
+    {
+      path: '/index.html',
+      redirect: '/'
+    },
     {
       path: '/search',
       name: 'Search',
