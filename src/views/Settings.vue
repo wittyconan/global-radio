@@ -194,9 +194,9 @@ const sleepTimerOptions = computed(() => [
   { value: 15, label: t('settings.minutes') },
   { value: 30, label: t('settings.minutes') },
   { value: 45, label: t('settings.minutes') },
-  { value: 60, label: t('settings.hours') },
+  { value: 60, label: t('settings.minutes') },
   { value: 90, label: t('settings.minutes') },
-  { value: 120, label: t('settings.hours') }
+  { value: 120, label: t('settings.minutes') }
 ])
 
 const setVolume = (event: Event) => {

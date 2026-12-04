@@ -32,6 +32,13 @@
           </div>
           <ThemeToggle />
           <button
+            @click="$router.push('/settings')"
+            class="p-1.5 rounded-full hover:bg-gray-100 dark:hover:bg-dark-gray transition-colors"
+            :title="t('nav.settings')"
+          >
+            <Cog6ToothIcon class="w-5 h-5 text-ios-gray dark:text-dark-secondary" />
+          </button>
+          <button
             v-if="playerStore.favorites.length > 0"
             @click="showClearDialog = true"
             :class="[
@@ -196,7 +203,7 @@ import StationCard from '@/components/StationCard.vue'
 import StationGridCard from '@/components/StationGridCard.vue'
 import ShareModal from '@/components/ShareModal.vue'
 import ThemeToggle from '@/components/ThemeToggle.vue'
-import { HeartIcon, Bars3Icon, Squares2X2Icon } from '@heroicons/vue/24/outline'
+import { HeartIcon, Bars3Icon, Squares2X2Icon, Cog6ToothIcon } from '@heroicons/vue/24/outline'
 
 const playerStore = usePlayerStore()
 const languageStore = useLanguageStore()

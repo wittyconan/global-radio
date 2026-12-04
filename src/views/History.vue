@@ -32,6 +32,13 @@
           </div>
           <ThemeToggle />
           <button
+            @click="$router.push('/settings')"
+            class="p-1.5 rounded-full hover:bg-gray-100 dark:hover:bg-dark-gray transition-colors"
+            :title="t('nav.settings')"
+          >
+            <Cog6ToothIcon class="w-5 h-5 text-ios-gray dark:text-dark-secondary" />
+          </button>
+          <button
             v-if="historyStore.history.length > 0"
             @click="showClearConfirm = true"
             class="text-ios-red text-sm font-medium hover:bg-red-50 dark:hover:bg-red-900/20 px-3 py-1 rounded-ios transition-colors"
@@ -184,7 +191,8 @@ import { ref, computed, onMounted } from 'vue'
 import {
   ClockIcon,
   Bars3Icon,
-  Squares2X2Icon
+  Squares2X2Icon,
+  Cog6ToothIcon
 } from '@heroicons/vue/24/outline'
 import ThemeToggle from '@/components/ThemeToggle.vue'
 import StationGridCard from '@/components/StationGridCard.vue'

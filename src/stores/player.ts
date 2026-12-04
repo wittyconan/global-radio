@@ -358,6 +358,16 @@ export const usePlayerStore = defineStore('player', () => {
     }
   }
 
+  // 移动收藏位置（首页编辑模式调位置用）
+  const moveFavorite = (fromIndex: number, toIndex: number) => {
+    if (fromIndex < 0 || fromIndex >= favorites.value.length) return
+    if (toIndex < 0 || toIndex >= favorites.value.length) return
+    if (fromIndex === toIndex) return
+    const [item] = favorites.value.splice(fromIndex, 1)
+    favorites.value.splice(toIndex, 0, item)
+    saveFavorites()
+  }
+
   // 移除收藏（别名方法）
   const removeFavorite = (stationUuid: string) => {
     removeFromFavorites(stationUuid)
@@ -501,6 +511,7 @@ export const usePlayerStore = defineStore('player', () => {
     addToFavorites,
     removeFromFavorites,
     removeFavorite,
+    moveFavorite,
     toggleFavorite,
     isStationFavorite,
     clearFavorites,

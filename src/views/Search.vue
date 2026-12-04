@@ -34,6 +34,14 @@
               </svg>
             </button>
           </div>
+          <!-- 设置 -->
+          <button
+            @click="$router.push('/settings')"
+            class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-dark-gray transition-colors"
+            :title="t('nav.settings')"
+          >
+            <Cog6ToothIcon class="w-5 h-5 text-ios-gray dark:text-dark-secondary" />
+          </button>
         </div>
       </div>
     </header>
@@ -227,6 +235,7 @@
 
 <script setup lang="ts">
 import { ref, computed, onMounted, nextTick } from 'vue'
+import { Cog6ToothIcon } from '@heroicons/vue/24/outline'
 import { usePlayerStore } from '@/stores/player'
 import { useLanguageStore } from '@/stores/language'
 import { useToastStore } from '@/stores/toast'
