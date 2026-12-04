@@ -32,6 +32,7 @@ export const createSimpleTranslations = (): Record<SupportedLanguage, any> => {
       more: 'More',
       recentlyPlayed: 'Recently Played',
       loadMore: 'Load More',
+      showLess: 'Show Less',
       loading: 'Loading...',
       noStations: 'No stations',
       playAll: 'Play All'
@@ -249,6 +250,7 @@ export const createSimpleTranslations = (): Record<SupportedLanguage, any> => {
         more: '更多',
         recentlyPlayed: '最近播放',
         loadMore: '加载更多',
+        showLess: '收起',
         loading: 'Loading...',
         noStations: '暂无电台',
         playAll: '播放全部'
@@ -467,6 +469,7 @@ export const createSimpleTranslations = (): Record<SupportedLanguage, any> => {
         more: 'Más',
         recentlyPlayed: 'Reproducidas recientemente',
         loadMore: 'Cargar más',
+        showLess: 'Mostrar menos',
         loading: 'Cargando...',
         noStations: 'No hay radios',
         playAll: 'Reproducir todas'
@@ -676,6 +679,7 @@ export const createSimpleTranslations = (): Record<SupportedLanguage, any> => {
         more: 'Plus',
         recentlyPlayed: 'Récemment jouées',
         loadMore: 'Charger plus',
+        showLess: 'Afficher moins',
         loading: 'Chargement...',
         noStations: 'Aucune radio',
         playAll: 'Jouer tout'
@@ -888,6 +892,7 @@ export const createSimpleTranslations = (): Record<SupportedLanguage, any> => {
         more: 'Mehr',
         recentlyPlayed: 'Kürzlich gespielt',
         loadMore: 'Mehr laden',
+        showLess: 'Weniger anzeigen',
         loading: 'Laden...',
         noStations: 'Keine Radios',
         playAll: 'Alle abspielen'
@@ -1100,6 +1105,7 @@ export const createSimpleTranslations = (): Record<SupportedLanguage, any> => {
         more: 'もっと',
         recentlyPlayed: '最近再生',
         loadMore: 'もっと読み込む',
+        showLess: '閉じる',
         loading: '読み込み中...',
         noStations: 'ラジオなし',
         playAll: 'すべて再生'
@@ -1306,6 +1312,7 @@ export const createSimpleTranslations = (): Record<SupportedLanguage, any> => {
         more: '더보기',
         recentlyPlayed: '최근 재생',
         loadMore: '더 불러오기',
+        showLess: '접기',
         loading: '로딩 중...',
         noStations: '라디오 없음',
         playAll: '모두 재생'
@@ -1518,6 +1525,7 @@ export const createSimpleTranslations = (): Record<SupportedLanguage, any> => {
         more: 'Еще',
         recentlyPlayed: 'Недавно воспроизведенные',
         loadMore: 'Загрузить еще',
+        showLess: 'Свернуть',
         loading: 'Загрузка...',
         noStations: 'Нет радио',
         playAll: 'Воспроизвести все'
@@ -1729,6 +1737,7 @@ export const createSimpleTranslations = (): Record<SupportedLanguage, any> => {
         more: 'المزيد',
         recentlyPlayed: 'تم تشغيلها مؤخراً',
         loadMore: 'تحميل المزيد',
+        showLess: 'عرض أقل',
         loading: 'جاري التحميل...',
         noStations: 'لا توجد محطات',
         playAll: 'تشغيل الكل'
@@ -1935,6 +1944,7 @@ export const createSimpleTranslations = (): Record<SupportedLanguage, any> => {
         more: 'Mais',
         recentlyPlayed: 'Tocadas recentemente',
         loadMore: 'Carregar mais',
+        showLess: 'Mostrar menos',
         loading: 'Carregando...',
         noStations: 'Nenhuma rádio',
         playAll: 'Tocar todas'
@@ -2135,6 +2145,7 @@ export const createSimpleTranslations = (): Record<SupportedLanguage, any> => {
         more: 'Altro',
         recentlyPlayed: 'Riprodotte di recente',
         loadMore: 'Carica altro',
+        showLess: 'Mostra meno',
         loading: 'Caricamento...',
         noStations: 'Nessuna radio',
         playAll: 'Riproduci tutto'
@@ -2341,6 +2352,7 @@ export const createSimpleTranslations = (): Record<SupportedLanguage, any> => {
         more: 'और',
         recentlyPlayed: 'हाल ही में बजाया गया',
         loadMore: 'और लोड करें',
+        showLess: 'कम दिखाएं',
         loading: 'लोड हो रहा है...',
         noStations: 'कोई रेडियो नहीं',
         playAll: 'सभी चलाएं'
@@ -2547,6 +2559,7 @@ export const createSimpleTranslations = (): Record<SupportedLanguage, any> => {
         more: 'เพิ่มเติม',
         recentlyPlayed: 'เล่นล่าสุด',
         loadMore: 'โหลดเพิ่มเติม',
+        showLess: 'แสดงน้อยลง',
         loading: 'กำลังโหลด...',
         noStations: 'ไม่มีวิทยุ',
         playAll: 'เล่นทั้งหมด'
@@ -2752,6 +2765,7 @@ export const createSimpleTranslations = (): Record<SupportedLanguage, any> => {
         more: 'Thêm',
         recentlyPlayed: 'Phát gần đây',
         loadMore: 'Tải thêm',
+        showLess: 'Thu gọn',
         loading: 'Đang tải...',
         noStations: 'Không có radio',
         playAll: 'Phát tất cả'

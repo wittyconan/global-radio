@@ -158,7 +158,7 @@
           <!-- 列表视图 -->
           <template v-if="viewMode === 'list'">
             <StationCard 
-              v-for="station in radioStore.topStations.slice(0, displayCount)" 
+              v-for="station in visibleTopStations" 
               :key="station.stationuuid"
               :station="station"
               @play="playStation"
@@ -170,7 +170,7 @@
           <!-- 网格视图 -->
           <template v-else>
             <StationGridCard 
-              v-for="station in radioStore.topStations.slice(0, displayCount)" 
+              v-for="station in visibleTopStations" 
               :key="'grid-' + station.stationuuid"
               :station="station"
               @play="playStation"
@@ -178,6 +178,16 @@
               @share="openShareModal"
             />
           </template>
+        </div>
+
+        <!-- 加载更多 / 收起：只在台数超过默认显示数时出现 -->
+        <div v-if="radioStore.topStations.length > displayCount" class="flex justify-center mt-6">
+          <button
+            @click="showAllTop = !showAllTop"
+            class="px-6 py-2.5 rounded-full bg-ios-light-gray dark:bg-dark-gray text-ios-dark-gray dark:text-dark-text font-medium hover:bg-ios-blue hover:text-white dark:hover:bg-ios-blue transition-all active:scale-95 shadow-sm"
+          >
+            {{ showAllTop ? (languageStore.t('home.showLess') || '收起') : (languageStore.t('home.loadMore') || '加载更多') }}
+          </button>
         </div>
       </section>
 
@@ -345,6 +355,13 @@ const displayCount = computed(() => {
   }
   return 8
 })
+
+// 首页音乐区默认只显示前 displayCount 个，点“加载更多”展开全部（官方台 40 个都在 topStations 里，
+// 新加的台排在后面，不展开就翻不到）；再点收起回到默认数量
+const showAllTop = ref(false)
+const visibleTopStations = computed(() =>
+  showAllTop.value ? radioStore.topStations : radioStore.topStations.slice(0, displayCount.value)
+)
 
 const isDiscovering = ref(false)
 const isShareModalVisible = ref(false)
